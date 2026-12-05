@@ -75,3 +75,15 @@ A successful response contains `heatmapData`, `bestTimes`, and `sample`:
 ```
 
 `heatmapData` gives average combined score, comment count, and `postCount` for each UTC day/hour bin. `bestTimes` contains up to the three bins with the highest average and the number of posts in each bin. Ranking remains based on average score. `sample` reports the number of posts analyzed, the oldest and newest post creation timestamps in Unix seconds, and whether more matching pages remained when collection stopped. An empty time window returns `404`; invalid parameters return `400`. Reddit errors are returned with their status, and timeouts return `504`.
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
